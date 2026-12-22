@@ -337,9 +337,13 @@ dialog::backdrop{background:rgba(11,51,54,.55)}
    LudekVideoTube 1.0
    Trzy tryby: Apps Script (google.script.run), PWA (fetch do /exec z kluczem), podgląd (dane przykładowe).
    ========================================================================= */
-const APP_VERSION = '1.1';
+const APP_VERSION = '1.2';
 const APP_DATE = '22.12.2026';
 const NEWS = {
+  '1.2': [
+    'Poprawka instalacji: VideoTube i inne Twoje aplikacje z tego samego adresu GitHub (np. SkillHub) instalują się teraz osobno i nie nadpisują się nawzajem.',
+    'Aktualizacja VideoTube nie czyści już pamięci offline innych Twoich aplikacji.'
+  ],
   '1.1': [
     'Nowa ikona aplikacji „Wachlarz”: szklane karty filmów z białym przyciskiem odtwarzania i koralową kropką nowości.',
     'Ta sama ikona w karcie przeglądarki, na ekranie telefonu (Android i iPhone) i w okrągłej masce Androida.'
@@ -353,6 +357,7 @@ const NEWS = {
   ]
 };
 const OLDER = [
+  ['1.1', 'Nowa ikona aplikacji „Wachlarz”.'],
   ['1.0', 'Pierwsza wersja aplikacji: feed tylko z Twoich twórców, kategorie, Ulubione, Ciekawe i Obejrzane, odtwarzacz z zapamiętywaniem miejsca, sprawdzanie co 4 godziny.'],
   ['Makieta 1.4', 'Obłe przyciski, pola i filtry.'],
   ['Makieta 1.3', 'Zwijany panel boczny, Ustawienia z informacjami o aplikacji, komunikat bez internetu.'],

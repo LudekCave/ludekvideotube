@@ -2,7 +2,7 @@
   "name": "LudekVideoTube",
   "short_name": "VideoTube",
   "description": "Tylko twórcy z Twojej listy",
-  "id": "./",
+  "id": "/ludekvideotube/",
   "start_url": "./#/feed",
   "scope": "./",
   "display": "standalone",
